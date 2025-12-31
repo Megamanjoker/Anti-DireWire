@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "antidirewire:alexandrite_block",
+    "antidirewire:raw_alexandrite_block",
+    "antidirewire:alexandrite_ore",
+    "antidirewire:deepslate_alexandrite_ore"
+  ]
+}

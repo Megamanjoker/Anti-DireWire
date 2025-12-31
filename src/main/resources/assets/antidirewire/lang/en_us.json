@@ -1,0 +1,15 @@
+{
+  "item.antidirewire.alexandrite": "Alexandrite Gem",
+  "item.antidirewire.raw_alexandrite": "Raw Alexandrite",
+
+  "block.antidirewire.alexandrite_block": "Block of Alexandrite",
+  "item.antidirewire.alexandrite_block": "Block of Alexandrite",
+  "block.antidirewire.raw_alexandrite_block": "Block of Raw Alexandrite",
+  "item.antidirewire.raw_alexandrite_block": "Block of Raw Alexandrite",
+
+  "creativetab.antidirewire.alexandrite_items": "Alexandrite Items",
+  "creativetab.antidirewire.alexandrite_blocks": "Alexandrite Blocks",
+
+  "block.antidirewire.alexandrite_ore": "Alexandrite Ore",
+  "block.antidirewire.deepslate_alexandrite_ore": "Deepslate Alexandrite Ore"
+}
